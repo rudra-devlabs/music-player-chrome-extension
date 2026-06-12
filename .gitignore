@@ -1,0 +1,21 @@
+# ── OS & Editor ──────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# ── Logs ─────────────────────────────────────────────────
+*.log
+npm-debug.log*
+
+# ── Node (if ever used for build tooling) ────────────────
+node_modules/
+package-lock.json
+
+# ── Extension build output (if packed) ───────────────────
+*.crx
+*.pem
+*.zip
